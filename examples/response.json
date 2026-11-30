@@ -1,0 +1,27 @@
+{
+  "status": 0,
+  "body": {
+    "more": 0,
+    "measuregrps": [
+      {
+        "grpid": 1,
+        "date": 1767225600,
+        "measures": [
+          { "type": 9, "value": 785, "unit": -1 },
+          { "type": 10, "value": 12000, "unit": -2 },
+          { "type": 11, "value": 65, "unit": 0 }
+        ]
+      },
+      {
+        "grpid": 2,
+        "date": 1767229200,
+        "measures": [{ "type": 10, "value": 121, "unit": 0 }]
+      },
+      {
+        "grpid": 3,
+        "date": 1767232800,
+        "measures": [{ "type": 1, "value": 70000, "unit": -3 }]
+      }
+    ]
+  }
+}
