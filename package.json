@@ -1,0 +1,22 @@
+{
+  "name": "withings-bp-csv",
+  "version": "0.1.0",
+  "description": "Convert a saved Withings getmeas response to blood pressure CSV offline",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "exports": "./src/measurements.js",
+  "bin": {
+    "withings-bp-csv": "./bin/withings-bp-csv.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "examples"
+  ],
+  "scripts": {
+    "test": "node --test"
+  }
+}
