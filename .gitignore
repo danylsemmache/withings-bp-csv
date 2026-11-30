@@ -1,0 +1,7 @@
+node_modules/
+*.tgz
+*.csv
+!examples/expected.csv
+*.json
+!package.json
+!examples/response.json
